@@ -4,6 +4,12 @@ All notable changes to VaryGuard are recorded here.
 Format follows [Keep a Changelog](https://keepachangelog.com/); versions use
 [Semantic Versioning](https://semver.org/).
 
+## [0.1.1] - 2026-12-26
+
+- Headers: added `Requires at least: 5.8` and `Requires PHP: 7.4`
+- Verified on PHP 8.3 and 8.4 (lint + variant harness, `E_ALL`);
+  no behaviour change
+
 ## [0.1.0] - 2026-11-26
 
 First public release.

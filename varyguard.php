@@ -2,7 +2,9 @@
 /**
  * Plugin Name:       VaryGuard
  * Description:       Keeps content-negotiated variants (HTML for browsers, text/markdown for agents) from contaminating each other in the WordPress page cache: sends Vary: Accept, never lets the markdown variant into the page cache, and can set a vary cookie for caches that key on cookies.
- * Version:           0.1.0
+ * Version:           0.1.1
+ * Requires at least: 5.8
+ * Requires PHP:      7.4
  * Author:            Sahinul Islam Laskar
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
